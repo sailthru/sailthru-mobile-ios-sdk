@@ -1,0 +1,6 @@
+framework module SailthruMobileExtension {
+    umbrella header "SailthruMobileExtension.h"
+
+    export *
+    module * { export * }
+}
