@@ -1,19 +1,17 @@
-[![CocoaPods platforms](http://img.shields.io/cocoapods/p/Marigold.svg?style=flat)](http://img.shields.io/cocoapods/p/Marigold.svg?style=flat)
-[![CocoaPods license](http://img.shields.io/cocoapods/l/Marigold.svg?style=flat)](http://img.shields.io/cocoapods/l/Marigold.svg?style=flat)
-[![CocoaPods pod version](http://img.shields.io/cocoapods/v/Marigold.svg?style=flat)](http://img.shields.io/cocoapods/v/Marigold.svg?style=flat)
-[![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
+[![SwiftPM compatible](https://img.shields.io/badge/SwiftPM-compatible-4BC51D)](https://docs.mobile.sailthru.com/docs/ios-integration)
+[![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-brightgreen.svg?style=flat)](https://github.com/Carthage/Carthage)
 
-Marigold SDK for iOS
+Sailthru Mobile SDK for iOS
 ==========================
 
 Overview
 -------
 
-The Marigold SDK for iOS is a drop in library that allows the Marigold Mobile Marketing platform to integrate with your iOS apps.
+The Sailthru Mobile SDK for iOS is a drop in library that allows the Sailthru Mobile Marketing platform to integrate with your iOS apps.
 
 The integration process usually only takes a few minutes.
 
-This project contains the Marigold library and the MarigoldExtension library.
+This project contains the SailthruMobile library and the SailthruMobileExtension library.
 
 Integration
 ------
