@@ -1,4 +1,5 @@
-[![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
+[![Swift Package Manager supported](https://img.shields.io/badge/Swift_Package_Manager-supported-brightgreen?logo=swift&logoColor=white)](https://github.com/sailthru/sailthru-mobile-ios-sdk#integration)
+[![Carthage supported](https://img.shields.io/badge/Carthage-supported-brightgreen.svg?style=flat)](https://github.com/Carthage/Carthage)
 
 Sailthru Mobile SDK for iOS
 ==========================
